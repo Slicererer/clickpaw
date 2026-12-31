@@ -21,7 +21,7 @@ a { color: inherit; }
 .white { background: #fff; }
 .hero, .top, .color { background: var(--fur); transition: background .4s; }
 
-.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.top { position: relative; margin-bottom: -1px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
 .name { display: flex; align-items: center; gap: 6px; font-size: 24px; font-weight: 700; text-decoration: none; }
 nav { display: flex; align-items: center; gap: 24px; font-weight: 600; }
 nav a:not(.btn) { text-decoration: none; padding-block: 10px; }
