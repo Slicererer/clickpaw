@@ -14,7 +14,7 @@
   ];
 
   const who = () => body.dataset.pet;
-  const art = pose => `img/${who() === "dog" ? "dog" : "cat"}-${pose}.webp`;
+  const art = pose => `img/${who() === "none" ? "cat" : who()}-${pose}.webp`;
   const mood = m => { pet.src = art(m); pet.classList.toggle("wide", m === "fetch"); };
   const wait = (ms, id) => new Promise((ok, no) => setTimeout(() => id === run ? ok() : no("newer"), ms));
 
@@ -61,7 +61,7 @@
     const w = who();
     hand.src = w === "none" ? "img/arrow.webp" : art("paw");
     document.querySelectorAll("[data-img]").forEach(i => { i.src = i.dataset.img === "paw" && w === "none" ? "img/arrow.webp" : art(i.dataset.img); });
-    pet.alt = w === "dog" ? "The dog, sitting on nano's bar" : "The cat, sitting on nano's bar";
+    pet.alt = `The ${w === "none" ? "cat" : w}, sitting on nano's bar`;
     document.querySelector("h1").textContent = w === "none" ? "Say it, and nano clicks it." : `Say it, and your ${w} clicks it.`;
   }
   document.querySelectorAll("[name=pet]").forEach(r => r.onchange = () => { body.dataset.pet = r.value; dress(); play(Math.max(0, [...document.querySelectorAll("#tries button")].findIndex(b => b.getAttribute("aria-pressed") === "true"))); });

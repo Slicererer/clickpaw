@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clickpaw</title>
-<meta name="description" content="A tiny helper for Windows, Mac and Linux, with a cat or a dog on top. Say what you want, and nano does it. $5, once. Try 15 tasks free.">
+<meta name="description" content="A tiny helper for Windows, Mac and Linux, with a cat, dog, bunny, fox or panda on top. Say what you want, and nano does it. $5, once. Try 15 tasks free.">
 <meta property="og:title" content="Clickpaw">
-<meta property="og:description" content="A tiny helper for Windows, Mac and Linux, with a cat or a dog on top. $5, once.">
+<meta property="og:description" content="A tiny helper for Windows, Mac and Linux, with a cat, dog, bunny, fox or panda on top. $5, once.">
 <link rel="icon" href="img/cat-paw-cursor.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?3">
+<link rel="stylesheet" href="style.css?4">
 </head>
 <body data-pet="cat">
 
@@ -24,13 +24,16 @@
 <section class="band hero">
   <div class="intro">
     <h1>Say it, and your cat clicks it.</h1>
-    <p>Clickpaw is a tiny helper that sits on your desktop, on Windows, Mac or Linux. Type or say what you want, and it fills in forms, finds files, writes lists and looks things up.</p>
+    <p>Clickpaw is a tiny helper that sits on your desktop, on Windows, Mac or Linux. Type or say what you want, and it fills in forms, finds files, looks things up and reminds you.</p>
     <p class="row"><a class="btn" href="#get">Try 15 tasks free</a><a class="btn plain" href="#buy">Buy it for $5</a></p>
     <fieldset class="pick">
       <legend>Who should help you?</legend>
-      <label><input type="radio" name="pet" value="cat" checked><span>Cat</span></label>
-      <label><input type="radio" name="pet" value="dog"><span>Dog</span></label>
-      <label><input type="radio" name="pet" value="none"><span>No pet</span></label>
+      <label><input type="radio" name="pet" value="cat" checked><span><img src="img/cat-idle.webp" alt="" width="396" height="312">Cat</span></label>
+      <label><input type="radio" name="pet" value="dog"><span><img src="img/dog-idle.webp" alt="" width="396" height="312">Dog</span></label>
+      <label><input type="radio" name="pet" value="bunny"><span><img src="img/bunny-idle.webp" alt="" width="396" height="312">Bunny</span></label>
+      <label><input type="radio" name="pet" value="fox"><span><img src="img/fox-idle.webp" alt="" width="396" height="312">Fox</span></label>
+      <label><input type="radio" name="pet" value="panda"><span><img src="img/panda-idle.webp" alt="" width="396" height="312">Panda</span></label>
+      <label><input type="radio" name="pet" value="none"><span><i aria-hidden="true"></i>No pet</span></label>
     </fieldset>
   </div>
 
@@ -56,6 +59,9 @@
     <article><h3>Asks before anything big</h3><p>Send, delete, buy, or change a file: nano stops and waits for your yes. It never types passwords or card numbers.</p></article>
     <article><h3>Looks things up quietly</h3><p>Ask a question and it searches, reads and answers with its sources. No browser tabs pop open. Add a free Tavily key and it searches the whole web.</p></article>
     <article><h3>Edits files, with undo</h3><p>It writes and changes text files inside one folder that you choose. Every change can be taken back.</p></article>
+    <article><h3>Learns your tricks</h3><p>When a task worked, save it and give it a name. Next time, just say the name and nano does it again.</p></article>
+    <article><h3>Reminds you</h3><p>Say “remind me at 5 to call mom” or “set a timer for 10 minutes”. When it is time, your pet comes running with a note. Clickpaw has to be open for that.</p></article>
+    <article><h3>Works on text you select</h3><p>Select text in any app and press a shortcut. nano explains it, fixes the writing, makes it shorter or translates it, and can put the new text back.</p></article>
     <article><h3>Private if you want</h3><p>nano's own brain runs on your PC, and so does its hearing. Or bring an API key from a company you already use.</p></article>
     <article><h3>Stops when you say so</h3><p>Press Esc and it stops at once. Start typing in the window it is using, and it pauses for you.</p></article>
   </div>
@@ -63,16 +69,17 @@
 
 <section class="band color pets">
   <div class="words">
-    <h2>A pet that lives on your screen</h2>
+    <h2>A pet for your screen. You pick which one.</h2>
     <ul>
       <li>Pick it up and put it anywhere. It dangles while you carry it.</li>
-      <li>Move the mouse back and forth over it to pet it. The cat purrs, the dog is just as happy.</li>
+      <li>Move the mouse back and forth over it to pet it, and watch the hearts. Each pet has its own voice.</li>
       <li>Ask for a file, and it runs off and drags the file back to you.</li>
+      <li>Change your mind whenever you like. All five pets come with the app, and the bar and menu change color with them.</li>
       <li>Not a pet person? Turn it off. nano then points with a plain black arrow.</li>
     </ul>
   </div>
   <div class="poses">
-    <figure><img src="img/cat-swing.webp" data-img="swing" alt="" width="440" height="380" loading="lazy"><figcaption>Carry</figcaption></figure>
+    <figure><img src="img/cat-swing.webp" data-img="swing" alt="" width="440" height="412" loading="lazy"><figcaption>Carry</figcaption></figure>
     <figure><img src="img/cat-love.webp" data-img="love" alt="" width="440" height="380" loading="lazy"><figcaption>Pet</figcaption></figure>
     <figure><img src="img/cat-fetch.webp" data-img="fetch" alt="" width="648" height="312" loading="lazy"><figcaption>Fetch</figcaption></figure>
   </div>
@@ -97,7 +104,7 @@
     <h3 id="get">Download it free</h3>
     <p class="row"><a class="btn plain" data-link="windows" href="#get">Windows</a><a class="btn plain" data-link="mac" href="#get">Mac</a><a class="btn plain" data-link="linux" href="#get">Linux</a></p>
     <p class="note"><b>Windows:</b> open the file and press Install. The app is new and not signed yet, so Windows may show a blue “Windows protected your PC” box. If you downloaded it from this page, choose More info, then Run anyway.</p>
-    <p class="note"><b>If Windows Defender blocks it:</b> Defender may call version 1.2.1 a virus. We believe that is a false alarm, but Microsoft has not cleared it yet. Please leave Defender on, and use <a data-link="windowsOld" href="#get">version 1.1</a> for now. It has our old name, Skydive Nano.</p>
+    <p class="note"><b>If Windows Defender blocks it:</b> Defender may call version 1.3 a virus. We believe that is a false alarm, but Microsoft has not cleared it yet. Please leave Defender on, and use <a data-link="windowsOld" href="#get">version 1.1</a> for now. It has our old name, Skydive Nano.</p>
     <p class="note"><b>Mac:</b> drag Clickpaw onto Applications and open it. Apple has not checked this app, so your Mac blocks it the first time. If you downloaded it from this page, go to System Settings, Privacy &amp; Security, and press Open Anyway. Then turn on Clickpaw under Accessibility there, so nano can click for you.</p>
     <p class="note"><b>Linux:</b> this file is for Ubuntu, Mint and Debian. Open it and press Install. For other systems, get the <a data-link="linuxOther" href="#get">.tar.gz</a> and run install.sh.</p>
   </div>
@@ -106,10 +113,11 @@
 
 <section class="band white" id="questions">
   <h2>Questions</h2>
-  <details><summary>What do I get for $5?</summary><p>One license key. It unlocks the app you downloaded for good: every feature, both pets and no limit on tasks.</p></details>
+  <details><summary>What do I get for $5?</summary><p>One license key. It unlocks the app you downloaded for good: every feature, all five pets and no limit on tasks.</p></details>
   <details><summary>Does it send my files anywhere?</summary><p>Not with nano's own brain. What you say, your files and your windows stay on your computer. When nano looks something up, the search words go to Wikipedia, or to Tavily if you added its key, and the pages it reads see a normal visit. With an API key, what you ask and what nano reads for you goes to that company.</p></details>
   <details><summary>Can it make mistakes?</summary><p>Yes. Read what it asks before you say yes, and check important work.</p></details>
   <details><summary>Can it search the whole web?</summary><p>Yes, with your own free key from <a href="https://app.tavily.com">Tavily</a>, a search service. Their free plan has 1,000 searches a month. Without a key, nano searches Wikipedia.</p></details>
+  <details><summary>Do reminders and copied text use the brain?</summary><p>Reminders and timers do not: they work by themselves, without internet. For text you select, nano uses the brain you chose. With its own brain the text stays on your computer. With an API key it goes to that company.</p></details>
   <details><summary>How do I get updates?</summary><p>Press the three dots, then Check for updates. On Windows, your pet brings the new version. (Version 1.1 cannot fetch updates. For that one, come back here to download the next version.) On Mac and Linux, it opens this page so you can download it. You keep your settings and license key.</p></details>
   <details><summary>How do I remove it?</summary><p>On Windows: Settings, Apps, Clickpaw (Skydive Nano in version 1.1), Uninstall. On a Mac: drag it from Applications to the Bin. On Linux: remove it in your software store. Your nano folder stays where it is.</p></details>
 </section>
@@ -118,6 +126,6 @@
 <footer class="band"><p>Clickpaw is an independent app. It is not made by, or connected to, OpenAI or Google.</p><p id="contact"></p></footer>
 
 <script src="links.js?6"></script>
-<script src="demo.js?2"></script>
+<script src="demo.js?3"></script>
 </body>
 </html>
