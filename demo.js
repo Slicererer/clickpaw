@@ -75,7 +75,7 @@
   document.querySelectorAll("[data-link]").forEach(a => { const u = LINKS[a.dataset.link]; if (ok(u)) a.href = u; else missing.push(a.dataset.link); });
   if (missing.length) {
     $("soon").hidden = false;
-    $("soon").textContent = missing.includes("buy") && missing.includes("trial") ? "The download and the checkout open soon." : missing.includes("buy") ? "The checkout opens soon. You can already try it for free." : "The download opens soon.";
+    $("soon").textContent = missing.includes("buy") ? "The checkout opens soon. You can already try it for free." : "Some downloads open soon.";
   }
   if (LINKS.contact) { const a = document.createElement("a"); a.href = LINKS.contact.includes("@") ? "mailto:" + LINKS.contact : LINKS.contact; a.textContent = "Need help? Get in touch."; $("contact").append(a); }
 

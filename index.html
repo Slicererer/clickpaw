@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clickpaw</title>
-<meta name="description" content="A tiny helper for your PC, with a cat or a dog on top. Say what you want, and nano does it. $5, once. Try 15 tasks free.">
+<meta name="description" content="A tiny helper for Windows, Mac and Linux, with a cat or a dog on top. Say what you want, and nano does it. $5, once. Try 15 tasks free.">
 <meta property="og:title" content="Clickpaw">
-<meta property="og:description" content="A tiny helper for your PC, with a cat or a dog on top. $5, once.">
+<meta property="og:description" content="A tiny helper for Windows, Mac and Linux, with a cat or a dog on top. $5, once.">
 <link rel="icon" href="img/cat-paw-cursor.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?2">
+<link rel="stylesheet" href="style.css?3">
 </head>
 <body data-pet="cat">
 
@@ -24,8 +24,8 @@
 <section class="band hero">
   <div class="intro">
     <h1>Say it, and your cat clicks it.</h1>
-    <p>Clickpaw is a tiny helper that sits on your Windows desktop. Type or say what you want, and it fills in forms, finds files, writes lists and looks things up.</p>
-    <p class="row"><a class="btn" data-link="trial" href="#buy">Try 15 tasks free</a><a class="btn plain" href="#buy">Buy it for $5</a></p>
+    <p>Clickpaw is a tiny helper that sits on your desktop, on Windows, Mac or Linux. Type or say what you want, and it fills in forms, finds files, writes lists and looks things up.</p>
+    <p class="row"><a class="btn" href="#get">Try 15 tasks free</a><a class="btn plain" href="#buy">Buy it for $5</a></p>
     <fieldset class="pick">
       <legend>Who should help you?</legend>
       <label><input type="radio" name="pet" value="cat" checked><span>Cat</span></label>
@@ -80,22 +80,25 @@
 
 <section class="band white" id="need">
   <h2>What you need</h2>
-  <p>A PC with Windows 10 or 11 (64-bit), and one of these two brains for nano:</p>
+  <p>A PC with Windows 10 or 11 (64-bit), a Mac with macOS 12 or newer, or a 64-bit Linux PC from Ubuntu 22.04 on. The Mac and Linux versions are new, and were tested on macOS 15 and Ubuntu 22.04. You also need one of these two brains for nano:</p>
   <div class="brains">
-    <article><h3>nano's own brain</h3><p class="big">Free, on your PC</p><p>Needs <a href="https://ollama.com/download">Ollama</a> (free) and about 9 GB of disk space. A graphics card with 8 GB of memory is recommended. Without one it works, but slowly. Talking to nano needs this brain.</p></article>
-    <article><h3>Your own API key</h3><p class="big">Small download, any PC</p><p>Use a key from an AI company, such as Claude, OpenAI or Gemini. That company bills you for what you use, and gets the text, files and windows you ask nano about.</p></article>
+    <article><h3>nano's own brain</h3><p class="big">Free, on your computer</p><p>Needs <a href="https://ollama.com/download">Ollama</a> (free) and about 9 GB of disk space. A graphics card with 8 GB of memory is recommended. Without one it works, but slowly. Talking to nano needs this brain.</p></article>
+    <article><h3>Your own API key</h3><p class="big">Small download, any computer</p><p>Use a key from an AI company, such as Claude, OpenAI or Gemini. That company bills you for what you use, and gets the text, files and windows you ask nano about.</p></article>
   </div>
-  <p>The app itself is under 1 MB. Mac and Linux versions are being worked on, and are not for sale yet.</p>
+  <p>On Linux, nano can do the most when you sign in with X11. With Wayland, its shortcut and its own mouse and keyboard may not work in every app.</p>
 </section>
 
 <section class="band buy" id="buy">
   <div>
     <h2>$5, once</h2>
     <p>No subscription. Try it first: the download comes with 15 free tasks. When you like it, buy a license key and paste it into the app.</p>
-    <p class="row"><a class="btn" data-link="buy" href="#buy">Buy a key for $5</a><a class="btn plain" data-link="trial" href="#buy">Download for Windows</a></p>
+    <p class="row"><a class="btn" data-link="buy" href="#buy">Buy a key for $5</a></p>
     <p class="soon" id="soon" hidden></p>
-    <p class="note">Clickpaw used to be called Skydive Nano. The download still has the old name (version 1.1) until the next version is ready.</p>
-    <p class="note">The app is new and not signed yet, so Windows may show a blue “Windows protected your PC” box. If you downloaded it from this page, choose More info, then Run anyway.</p>
+    <h3 id="get">Download it free</h3>
+    <p class="row"><a class="btn plain" data-link="windows" href="#get">Windows</a><a class="btn plain" data-link="mac" href="#get">Mac</a><a class="btn plain" data-link="linux" href="#get">Linux</a></p>
+    <p class="note"><b>Windows:</b> open the file and press Install. This is version 1.1, which still has our old name, Skydive Nano. The Clickpaw version is coming. The app is new and not signed yet, so Windows may show a blue “Windows protected your PC” box. If you downloaded it from this page, choose More info, then Run anyway.</p>
+    <p class="note"><b>Mac:</b> drag Clickpaw onto Applications and open it. Apple has not checked this app, so your Mac blocks it the first time. If you downloaded it from this page, go to System Settings, Privacy &amp; Security, and press Open Anyway. Then turn on Clickpaw under Accessibility there, so nano can click for you.</p>
+    <p class="note"><b>Linux:</b> this file is for Ubuntu, Mint and Debian. Open it and press Install. For other systems, get the <a data-link="linuxOther" href="#get">.tar.gz</a> and run install.sh.</p>
   </div>
   <img src="img/cat-happy.webp" data-img="happy" alt="" width="396" height="312" loading="lazy">
 </section>
@@ -103,17 +106,17 @@
 <section class="band white" id="questions">
   <h2>Questions</h2>
   <details><summary>What do I get for $5?</summary><p>One license key. It unlocks the app you downloaded for good: every feature, both pets and no limit on tasks.</p></details>
-  <details><summary>Does it send my files anywhere?</summary><p>Not with nano's own brain. What you say, your files and your windows stay on your PC. When nano looks something up, the search words go to Wikipedia, or to Tavily if you added its key, and the pages it reads see a normal visit. With an API key, what you ask and what nano reads for you goes to that company.</p></details>
+  <details><summary>Does it send my files anywhere?</summary><p>Not with nano's own brain. What you say, your files and your windows stay on your computer. When nano looks something up, the search words go to Wikipedia, or to Tavily if you added its key, and the pages it reads see a normal visit. With an API key, what you ask and what nano reads for you goes to that company.</p></details>
   <details><summary>Can it make mistakes?</summary><p>Yes. Read what it asks before you say yes, and check important work.</p></details>
   <details><summary>Can it search the whole web?</summary><p>Yes, with your own free key from <a href="https://app.tavily.com">Tavily</a>, a search service. Their free plan has 1,000 searches a month. Without a key, nano searches Wikipedia.</p></details>
-  <details><summary>How do I get updates?</summary><p>Press the three dots, then Check for updates. Your pet brings the new version, and you keep your settings and license key. Versions 1.0 and 1.1, from when it was called Skydive Nano, cannot fetch updates. For those, come back here to download the next version.</p></details>
-  <details><summary>How do I remove it?</summary><p>Windows Settings, Apps, Clickpaw (Skydive Nano in version 1.1), Uninstall. Your nano folder stays where it is.</p></details>
+  <details><summary>How do I get updates?</summary><p>Press the three dots, then Check for updates. On Windows, your pet brings the new version. (Version 1.1 cannot fetch updates. For that one, come back here to download the next version.) On Mac and Linux, it opens this page so you can download it. You keep your settings and license key.</p></details>
+  <details><summary>How do I remove it?</summary><p>On Windows: Settings, Apps, Clickpaw (Skydive Nano in version 1.1), Uninstall. On a Mac: drag it from Applications to the Bin. On Linux: remove it in your software store. Your nano folder stays where it is.</p></details>
 </section>
 </main>
 
 <footer class="band"><p>Clickpaw is an independent app. It is not made by, or connected to, OpenAI or Google.</p><p id="contact"></p></footer>
 
-<script src="links.js?4"></script>
-<script src="demo.js"></script>
+<script src="links.js?5"></script>
+<script src="demo.js?2"></script>
 </body>
 </html>
