@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skydive Nano</title>
+<meta name="description" content="A tiny helper for your PC, with a cat or a dog on top. Say what you want, and nano does it. $5, once. Try 15 tasks free.">
+<meta property="og:title" content="Skydive Nano">
+<meta property="og:description" content="A tiny helper for your PC, with a cat or a dog on top. $5, once.">
+<link rel="icon" href="img/cat-paw-cursor.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-pet="cat">
+
+<header class="band top">
+  <a class="name" href="#top"><img src="img/cat-paw.webp" data-img="paw" alt="" width="40" height="40">Skydive Nano</a>
+  <nav><a href="#does">What it does</a><a href="#need">What you need</a><a href="#questions">Questions</a><a class="btn small" href="#buy">Get it for $5</a></nav>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="intro">
+    <h1>Say it, and your cat clicks it.</h1>
+    <p>Skydive Nano is a tiny helper that sits on your Windows desktop. Type or say what you want, and it fills in forms, finds files, writes lists and looks things up.</p>
+    <p class="row"><a class="btn" data-link="trial" href="#buy">Try 15 tasks free</a><a class="btn plain" href="#buy">Buy it for $5</a></p>
+    <fieldset class="pick">
+      <legend>Who should help you?</legend>
+      <label><input type="radio" name="pet" value="cat" checked><span>Cat</span></label>
+      <label><input type="radio" name="pet" value="dog"><span>Dog</span></label>
+      <label><input type="radio" name="pet" value="none"><span>No pet</span></label>
+    </fieldset>
+  </div>
+
+  <div class="demo">
+    <div class="desk" id="desk">
+      <i class="hill far"></i><i class="hill near"></i>
+      <div class="win" id="win" aria-live="polite"></div>
+      <div class="nano" id="nano">
+        <img class="pet" id="pet" src="img/cat-idle.webp" alt="The cat, sitting on nano's bar" width="396" height="312">
+        <div class="bar"><span id="said">Pick something for nano to do</span><i class="round mic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="4" width="6" height="10" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/></svg></i><i class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 12h0M12 12h0M18 12h0"/></svg></i></div>
+      </div>
+      <img class="hand" id="hand" src="img/cat-paw.webp" alt="" width="88" height="88">
+    </div>
+    <div class="tries" id="tries"></div>
+    <p class="note">A drawing of the app that you can play with. The pets and paws are the real ones.</p>
+  </div>
+</section>
+
+<section class="band white" id="does">
+  <h2>It does the clicking, you stay in charge</h2>
+  <div class="facts">
+    <article><h3>Works in your own apps</h3><p>nano reads the window you ask about, fills in the boxes and presses the buttons. You see its paw move to each spot before it clicks.</p></article>
+    <article><h3>Asks before anything big</h3><p>Send, delete, buy, or change a file: nano stops and waits for your yes. It never types passwords or card numbers.</p></article>
+    <article><h3>Looks things up quietly</h3><p>Ask a question and it reads Wikipedia and web pages, then answers with its sources. No browser tabs pop open.</p></article>
+    <article><h3>Edits files, with undo</h3><p>It writes and changes text files inside one folder that you choose. Every change can be taken back.</p></article>
+    <article><h3>Private if you want</h3><p>nano's own brain runs on your PC, and so does its hearing. Or bring an API key from a company you already use.</p></article>
+    <article><h3>Stops when you say so</h3><p>Press Esc and it stops at once. Start typing in the window it is using, and it pauses for you.</p></article>
+  </div>
+</section>
+
+<section class="band color pets">
+  <div class="words">
+    <h2>A pet that lives on your screen</h2>
+    <ul>
+      <li>Pick it up and put it anywhere. It dangles while you carry it.</li>
+      <li>Move the mouse back and forth over it to pet it. The cat purrs, the dog is just as happy.</li>
+      <li>Ask for a file, and it runs off and drags the file back to you.</li>
+      <li>Not a pet person? Turn it off. nano then points with a plain black arrow.</li>
+    </ul>
+  </div>
+  <div class="poses">
+    <figure><img src="img/cat-swing.webp" data-img="swing" alt="" width="440" height="380" loading="lazy"><figcaption>Carry</figcaption></figure>
+    <figure><img src="img/cat-love.webp" data-img="love" alt="" width="440" height="380" loading="lazy"><figcaption>Pet</figcaption></figure>
+    <figure><img src="img/cat-fetch.webp" data-img="fetch" alt="" width="648" height="312" loading="lazy"><figcaption>Fetch</figcaption></figure>
+  </div>
+</section>
+
+<section class="band white" id="need">
+  <h2>What you need</h2>
+  <p>A PC with Windows 10 or 11 (64-bit), and one of these two brains for nano:</p>
+  <div class="brains">
+    <article><h3>nano's own brain</h3><p class="big">Free, on your PC</p><p>Needs <a href="https://ollama.com/download">Ollama</a> (free) and about 9 GB of disk space. A graphics card with 8 GB of memory is recommended. Without one it works, but slowly. Talking to nano needs this brain.</p></article>
+    <article><h3>Your own API key</h3><p class="big">Small download, any PC</p><p>Use a key from an AI company, such as Claude, OpenAI or Gemini. That company bills you for what you use, and gets the text, files and windows you ask nano about.</p></article>
+  </div>
+  <p>The app itself is under 1 MB. Mac and Linux versions are being worked on, and are not for sale yet.</p>
+</section>
+
+<section class="band buy" id="buy">
+  <div>
+    <h2>$5, once</h2>
+    <p>No subscription. Try it first: the download comes with 15 free tasks. When you like it, buy a license key and paste it into the app.</p>
+    <p class="row"><a class="btn" data-link="buy" href="#buy">Buy a key for $5</a><a class="btn plain" data-link="trial" href="#buy">Download for Windows</a></p>
+    <p class="soon" id="soon" hidden></p>
+    <p class="note">The app is new and not signed yet, so Windows may show a blue “Windows protected your PC” box. If you downloaded it from this page, choose More info, then Run anyway.</p>
+  </div>
+  <img src="img/cat-happy.webp" data-img="happy" alt="" width="396" height="312" loading="lazy">
+</section>
+
+<section class="band white" id="questions">
+  <h2>Questions</h2>
+  <details><summary>What do I get for $5?</summary><p>One license key. It unlocks the app you downloaded for good: every feature, both pets and no limit on tasks.</p></details>
+  <details><summary>Does it send my files anywhere?</summary><p>Not with nano's own brain. What you say, your files and your windows stay on your PC. When nano looks something up, the search words go to Wikipedia, and the pages it reads see a normal visit. With an API key, what you ask and what nano reads for you goes to that company.</p></details>
+  <details><summary>Can it make mistakes?</summary><p>Yes. Read what it asks before you say yes, and check important work.</p></details>
+  <details><summary>Can it search the whole web?</summary><p>No. It uses Wikipedia and pages it can read, so live prices, brand-new news and local shops are often out of its reach.</p></details>
+  <details><summary>How do I remove it?</summary><p>Windows Settings, Apps, Skydive Nano, Uninstall. Your nano folder stays where it is.</p></details>
+</section>
+</main>
+
+<footer class="band"><p>Skydive Nano is an independent app. It is not made by, or connected to, OpenAI or Google.</p><p id="contact"></p></footer>
+
+<script src="links.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
