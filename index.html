@@ -59,6 +59,9 @@
     <article><h3>Asks before anything big</h3><p>Send, delete, buy, or change a file: nano stops and waits for your yes. It never types passwords or card numbers.</p></article>
     <article><h3>Looks things up quietly</h3><p>Ask a question and it searches, reads and answers with its sources. No browser tabs pop open. Add a free Tavily key and it searches the whole web.</p></article>
     <article><h3>Edits files, with undo</h3><p>It writes and changes text files inside one folder that you choose. Every change can be taken back.</p></article>
+    <article><h3>Checks its own work</h3><p>After a longer job, nano looks again and compares it with what you asked. If something is missing, it goes back and fixes it.</p></article>
+    <article><h3>Asks when it is not sure</h3><p>Two lists, and you only said “my list”? nano asks which one you mean instead of guessing.</p></article>
+    <article><h3>Remembers what you tell it</h3><p>Say “remember that my email is…” and nano can use it in forms. You can see and delete everything it remembers. It refuses passwords and card numbers.</p></article>
     <article><h3>Learns your tricks</h3><p>When a task worked, save it and give it a name. Next time, just say the name and nano does it again.</p></article>
     <article><h3>Reminds you</h3><p>Say “remind me at 5 to call mom” or “set a timer for 10 minutes”. When it is time, your pet comes running with a note. Clickpaw has to be open for that.</p></article>
     <article><h3>Works on text you select</h3><p>Select text in any app and press a shortcut. nano explains it, fixes the writing, makes it shorter or translates it, and can put the new text back.</p></article>
@@ -90,7 +93,7 @@
   <p>A PC with Windows 10 or 11 (64-bit), a Mac with macOS 12 or newer, or a 64-bit Linux PC from Ubuntu 22.04 on. The Mac and Linux versions are new, and were tested on macOS 15 and Ubuntu 22.04. You also need one of these two brains for nano:</p>
   <div class="brains">
     <article><h3>nano's own brain</h3><p class="big">Free, on your computer</p><p>Needs <a href="https://ollama.com/download">Ollama</a> (free) and about 9 GB of disk space. A graphics card with 8 GB of memory is recommended. Without one it works, but slowly. Talking to nano needs this brain.</p></article>
-    <article><h3>Your own API key</h3><p class="big">Small download, any computer</p><p>Use a key from an AI company, such as Claude, OpenAI or Gemini. That company bills you for what you use, and gets the text, files and windows you ask nano about.</p></article>
+    <article><h3>Your own API key</h3><p class="big">Small download, any computer</p><p>Use a key from an AI company, such as Claude, OpenAI or Gemini. That company bills you for what you use, and gets the text, files and windows you ask nano about, and the things you told nano to remember.</p></article>
   </div>
   <p>On Linux, nano can do the most when you sign in with X11. With Wayland, its shortcut and its own mouse and keyboard may not work in every app.</p>
 </section>
@@ -104,7 +107,7 @@
     <h3 id="get">Download it free</h3>
     <p class="row"><a class="btn plain" data-link="windows" href="#get">Windows</a><a class="btn plain" data-link="mac" href="#get">Mac</a><a class="btn plain" data-link="linux" href="#get">Linux</a></p>
     <p class="note"><b>Windows:</b> open the file and press Install. The app is new and not signed yet, so Windows may show a blue “Windows protected your PC” box. If you downloaded it from this page, choose More info, then Run anyway.</p>
-    <p class="note"><b>If Windows Defender blocks it:</b> Defender may call version 1.3 a virus. We believe that is a false alarm, but Microsoft has not cleared it yet. Please leave Defender on, and use <a data-link="windowsOld" href="#get">version 1.1</a> for now. It has our old name, Skydive Nano.</p>
+    <p class="note"><b>If Windows Defender blocks it:</b> Defender may call version 1.3.5 a virus. We believe that is a false alarm, but Microsoft has not cleared it yet. Please leave Defender on, and use <a data-link="windowsOld" href="#get">version 1.1</a> for now. It has our old name, Skydive Nano.</p>
     <p class="note"><b>Mac:</b> drag Clickpaw onto Applications and open it. Apple has not checked this app, so your Mac blocks it the first time. If you downloaded it from this page, go to System Settings, Privacy &amp; Security, and press Open Anyway. Then turn on Clickpaw under Accessibility there, so nano can click for you.</p>
     <p class="note"><b>Linux:</b> this file is for Ubuntu, Mint and Debian. Open it and press Install. For other systems, get the <a data-link="linuxOther" href="#get">.tar.gz</a> and run install.sh.</p>
   </div>
@@ -114,7 +117,7 @@
 <section class="band white" id="questions">
   <h2>Questions</h2>
   <details><summary>What do I get for $5?</summary><p>One license key. It unlocks the app you downloaded for good: every feature, all five pets and no limit on tasks.</p></details>
-  <details><summary>Does it send my files anywhere?</summary><p>Not with nano's own brain. What you say, your files and your windows stay on your computer. When nano looks something up, the search words go to Wikipedia, or to Tavily if you added its key, and the pages it reads see a normal visit. With an API key, what you ask and what nano reads for you goes to that company.</p></details>
+  <details><summary>Does it send my files anywhere?</summary><p>Not with nano's own brain. What you say, what you told it to remember, your files and your windows stay on your computer. When nano looks something up, the search words go to Wikipedia, or to Tavily if you added its key, and the pages it reads see a normal visit. With an API key, what you ask, what nano reads for you and what you told it to remember goes to that company.</p></details>
   <details><summary>Can it make mistakes?</summary><p>Yes. Read what it asks before you say yes, and check important work.</p></details>
   <details><summary>Can it search the whole web?</summary><p>Yes, with your own free key from <a href="https://app.tavily.com">Tavily</a>, a search service. Their free plan has 1,000 searches a month. Without a key, nano searches Wikipedia.</p></details>
   <details><summary>Do reminders and copied text use the brain?</summary><p>Reminders and timers do not: they work by themselves, without internet. For text you select, nano uses the brain you chose. With its own brain the text stays on your computer. With an API key it goes to that company.</p></details>
